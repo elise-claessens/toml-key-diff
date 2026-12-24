@@ -9,3 +9,5 @@ fn main() {
     keys.dedup();
     println!("{{\"keys\":{:?}}}", keys);
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
