@@ -1,0 +1,1 @@
+Reads invoice metadata TOML from a clipboard pipe, deduplicates adjacent repeated keys, and prints key differences as compact JSON.
