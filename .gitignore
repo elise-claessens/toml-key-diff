@@ -1,0 +1,4 @@
+# toml-key-diff (elise-claessens) local ignores
+target/
+.direnv/
+dist/
